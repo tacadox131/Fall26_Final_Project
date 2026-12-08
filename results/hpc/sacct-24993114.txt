@@ -1,0 +1,5 @@
+JobID           JobName  Partition      State    Elapsed ExitCode        NodeList  AllocCPUS     ReqMem     MaxRSS 
+------------ ---------- ---------- ---------- ---------- -------- --------------- ---------- ---------- ---------- 
+24993114     math589-f+   windfall  COMPLETED   00:00:17      0:0         r7u02n2          4         2G            
+24993114.ba+      batch             COMPLETED   00:00:17      0:0         r7u02n2          4               229432K 
+24993114.ex+     extern             COMPLETED   00:00:17      0:0         r7u02n2          4                       
