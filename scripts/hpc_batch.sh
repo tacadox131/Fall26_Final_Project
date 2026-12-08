@@ -10,6 +10,7 @@ set -euo pipefail
 # Submit from the repository root. Supply your allocation/partition at submission
 # if your cluster requires them: sbatch --account=YOUR_ALLOCATION scripts/hpc_batch.sh
 # Activate your prepared Python environment before sbatch; do not install in the job.
+source .venv/bin/activate
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 mkdir -p results/hpc
 python3 -c 'import numpy, scipy; print(numpy.__version__, scipy.__version__)'

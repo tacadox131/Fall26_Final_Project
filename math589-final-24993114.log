@@ -1,0 +1,19 @@
+2.0.2 1.13.1
+1 workers, 180 fits, 1.399 s, 180 converged
+2 workers, 180 fits, 1.130 s, 180 converged
+4 workers, 180 fits, 0.796 s, 180 converged
+1 workers, 180 fits, 1.379 s, 180 converged
+2 workers, 180 fits, 1.094 s, 180 converged
+4 workers, 180 fits, 0.793 s, 180 converged
+1 workers, 180 fits, 1.376 s, 180 converged
+2 workers, 180 fits, 1.093 s, 180 converged
+4 workers, 180 fits, 0.784 s, 180 converged
+results/hpc/workers-1-repeat-1.json matched all cases; speedup 1.0
+results/hpc/workers-1-repeat-2.json matched all cases; speedup 1.0150188655291847
+results/hpc/workers-1-repeat-3.json matched all cases; speedup 1.0170881058455297
+results/hpc/workers-2-repeat-1.json matched all cases; speedup 1.238713093021916
+results/hpc/workers-2-repeat-2.json matched all cases; speedup 1.278787349305156
+results/hpc/workers-2-repeat-3.json matched all cases; speedup 1.2797831390328223
+results/hpc/workers-4-repeat-1.json matched all cases; speedup 1.7584928352775147
+results/hpc/workers-4-repeat-2.json matched all cases; speedup 1.764389431909675
+results/hpc/workers-4-repeat-3.json matched all cases; speedup 1.7847626360423021
